@@ -9,7 +9,7 @@ export default async function handler(req, res) {
   }
 
   const fields = 'campaign_name,spend,impressions,clicks,ctr,cpc,cpm,reach';
-  const preset = datePreset || 'last_7_days';
+  const preset = datePreset || 'last_7d';
   const url = `https://graph.facebook.com/v19.0/${adAccountId}/insights`
     + `?fields=${fields}&date_preset=${preset}&level=campaign&access_token=${token}`;
 
